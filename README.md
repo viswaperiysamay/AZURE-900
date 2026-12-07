@@ -1,5 +1,4 @@
 # AZ-900
-![AZ-900 Logo](C:\Users\P Viswa\Downloads\AZ-900-master\AZ-900-master\images)
 
 
 ## Introduction
