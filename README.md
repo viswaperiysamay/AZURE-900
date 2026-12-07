@@ -56,7 +56,8 @@ Azure has more global regions than any other cloud provider — which offers the
 There are 58 regions of Azure that are available around the world with 140 available in 140 countries.
 
 ### Regions
-![region](/images/az-graphic-two.png)
+<img width="535" height="460" alt="az-graphic-two" src="https://github.com/user-attachments/assets/550c8447-3583-426a-866f-03fb6dce363a" />
+
 
 Regions are geographical areas where Azure is present to deploy the Azure resources. It is a set of data centers with latency-defined perimeter connected
 via a dedicated regional low-latency network. How to Choose a Region?
