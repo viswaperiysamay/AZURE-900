@@ -1,4 +1,6 @@
 # AZ-900
+Complete AZ-900 Azure Fundamentals study notes, learning resources, hands-on labs, practice questions, diagrams, and exam preparation materials.
+
 
 
 ## Introduction
@@ -239,7 +241,8 @@ A load balancer is used in front of two VMs to access the data before reaching t
 - Outbound Traffic
 
 ### VPN Gateway
-![VPN](/images/vpn.png)
+<img width="703" height="314" alt="vpn" src="https://github.com/user-attachments/assets/6073e3d2-9222-450d-8b26-300fb9851dce" />
+
 
 VPN Stands for Virtual Private Network, a VPN gateway is useful for establishing the private connection between Azure resource and an onpremises environment, offices, the cloud or other premises within the cloud in order to establish a private secure connection. In Microsoft Azure, VPN gateway provides the managed services within the cloud.
 #### Virtual Network Gateway 
